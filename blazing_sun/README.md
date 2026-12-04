@@ -886,7 +886,7 @@ CRON_LIST_EMAILS_SCHEDULE=0 */10 * * * *  # Every 10 minutes
 
 ## 📄 License
 
-[Specify your license here]
+Licensed under the [PolyForm Noncommercial License 1.0.0](../LICENSE). Commercial use is not permitted.
 
 ---
 
