@@ -1342,7 +1342,7 @@ find /backups -type d -mtime +7 -exec rm -rf {} +
 
 ## 📄 License
 
-[Your License Here]
+Licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE). Commercial use is not permitted.
 
 ---
 
